@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "rooms": {
+      "$code": {
+        ".read": true,
+        ".write": "$code.matches(/^[0-9]{4}$/)"
+      }
+    }
+  }
+}
